@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #1A1A1A;
+}
+
+.text-fluid-h1 {
+  font-size: clamp(28px, 5vw, 56px);
+}
+
+.text-fluid-h2 {
+  font-size: clamp(22px, 4vw, 36px);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Blog dynamic HTML content styles */
+.dynamic-html-content h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #000C65;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+.dynamic-html-content p {
+  margin-bottom: 1.5rem;
+}
+.dynamic-html-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+.dynamic-html-content li {
+  margin-bottom: 0.5rem;
+}
+.dynamic-html-content strong {
+  color: #000C65;
+}
